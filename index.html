@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>siam2pos — ระบบขายหน้าร้านสำหรับร้านอาหาร</title>
+<meta name="description" content="siam2pos คือระบบขายหน้าร้าน (POS) บนเว็บ สำหรับร้านอาหารและเครื่องดื่มขนาดเล็กในประเทศไทย">
+<style>
+  :root { --ink:#1f2328; --muted:#57606a; --line:#d0d7de; --accent:#c2410c; --bg:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", "Noto Sans Thai", "Sarabun", Tahoma, sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; }
+  h1 span { color: var(--accent); }
+  h2 { font-size: 1.15rem; margin: 36px 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 24px; font-size: 1.05rem; }
+  ul { padding-left: 1.2rem; }
+  section + section { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 8px; }
+  footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; color: var(--muted); font-size: .9rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <section lang="th">
+    <h1>siam<span>2</span>pos</h1>
+    <p class="lead">ระบบขายหน้าร้าน (POS) บนเว็บ สำหรับร้านอาหารและเครื่องดื่มขนาดเล็กในประเทศไทย</p>
+
+    <h2>siam2pos ทำอะไร</h2>
+    <ul>
+      <li>ขายหน้าร้านบนแท็บเล็ตหรือเบราว์เซอร์ รับเงินสดและเงินโอนผ่าน QR พร้อมเพย์/QR ร้านค้า</li>
+      <li>พิมพ์ใบเสร็จและใบสั่งทำผ่านเครื่องพิมพ์ใบเสร็จ</li>
+      <li>จัดการเมนู ตัวเลือก สาขา และพนักงาน · ดูรายงานยอดขาย</li>
+      <li>แต่ละร้านมีฐานข้อมูลแยกของตัวเอง</li>
+    </ul>
+
+    <h2>การสำรองข้อมูล (siam2pos backup)</h2>
+    <p>ระบบสำรองฐานข้อมูลของแต่ละร้านทุกชั่วโมง เข้ารหัสไฟล์ก่อน แล้วอัปโหลดขึ้น Google Drive ของ siam2pos เพื่อกู้คืนได้เมื่อเครื่องเสียหาย แอป "siam2pos backup" เข้าถึงได้เฉพาะไฟล์ที่แอปสร้างเองเท่านั้น รายละเอียดอยู่ใน<a href="privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+
+    <h2>ติดต่อ</h2>
+    <p>อีเมล <a href="mailto:siam2pos@gmail.com">siam2pos@gmail.com</a></p>
+  </section>
+
+  <section lang="en">
+    <h2>About siam2pos (English)</h2>
+    <p>siam2pos is a web-based point-of-sale (POS) system for small food and beverage shops in Thailand: counter sales on a tablet or browser, cash and Thai QR payments, receipt and kitchen-ticket printing, menu/branch/staff management and sales reports. Each shop has its own separate database.</p>
+    <p><strong>siam2pos backup</strong> makes an hourly copy of each shop's database, encrypts it, and uploads it to siam2pos's own Google Drive so it can be restored if a server fails. It can only access files it created itself. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    <p>Contact: <a href="mailto:siam2pos@gmail.com">siam2pos@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">นโยบายความเป็นส่วนตัว · Privacy Policy</a> · © 2026 siam2pos
+  </footer>
+</main>
+</body>
+</html>
